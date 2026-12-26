@@ -1,0 +1,24 @@
+{
+  "name": "day-trader",
+  "description": "Eleven free Claude skills for researching and practicing trades: go through 500+ charts every morning and come back with three, show every stock politicians just reported buying, run any trade idea 10,000 times, read a chart, find out why a stock moved, check earnings, backtest a setup, size a trade, argue against it, paper trade it and find your worst habit. It never places a trade or connects to a brokerage. Not financial advice.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Maverick Maltin",
+    "url": "https://mavgpt.ai"
+  },
+  "homepage": "https://github.com/maverickmaltin/day-trader-skill",
+  "repository": "https://github.com/maverickmaltin/day-trader-skill",
+  "license": "MIT",
+  "keywords": [
+    "stocks",
+    "day trading",
+    "stock scanner",
+    "premarket",
+    "congress trades",
+    "politician trades",
+    "monte carlo",
+    "backtest",
+    "paper trading",
+    "trading journal"
+  ]
+}

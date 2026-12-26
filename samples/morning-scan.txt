@@ -1,0 +1,53 @@
+You: What should I watch today?
+
+SCANNED         510 charts · the S&P 500 and the Nasdaq 100 · prices through Thu Dec 24
+MARKET          S&P 500 +0.7% · Nasdaq 100 +0.5% · VIX 14.8 · 52% of these stocks are above their 50-day average
+LEVELS FOR      Mon Dec 28 only, out by the close (add --swing for a few days)
+CLOSED          the market isn't open again until Mon Dec 28, so this is the list for that day
+FUNNEL          510 charts -> 80 with a setup -> 3 worth a look
+
+1. UHS · Universal Health Services · Breaking out · score 87/100
+   LAST         $198.05 (+1.3%)
+   WHY          It closed above its highest price of the last month ($197.35).
+   WHY          Volume was 0.9 times normal, on a quiet day when the rest of the market did 0.3. So it was busier than most.
+   WHY          It normally moves about $5.57 a day (2.8%).
+   WHY          +11% over the last 3 months.
+   WATCH        $201.30 is the level that matters. Above it, the idea is on
+   WRONG BELOW  $199.07, once it has gone through $201.30
+   ROOM TO      $205.76 (twice the risk)
+   NEWS         Dec 23 · How Is Universal Health Services' Stock Performance Compared to Other Health Care Services Stocks? · https://www.barchart.com/story/news/9412110/how-is-universal-health-services-stock-performance-compared-to-other-health-care-services-stocks
+   NEWS         Dec 15 · Is Universal Health Services (UHS) Cheap After Its $500 Million Hospital Sale? · https://finance.yahoo.com/healthcare/articles/universal-health-services-uhs-cheap-060735750.html
+   NEWS         Nov 26 · Universal Health Services (UHS) Up 10.7% Since Last Earnings Report: Can It Continue? · https://finance.yahoo.com/healthcare/articles/universal-health-services-uhs-10-153018520.html
+   TEST IT      trader.py simulate UHS --entry 201.30 --stop 199.07 --target 205.76 --hold day --out .
+
+2. DPZ · Domino's · Breaking out · score 84/100
+   LAST         $378.61 (+1.7%)
+   WHY          It closed above its highest price of the last month ($374.00).
+   WHY          Volume was 0.5 times normal, on a quiet day when the rest of the market did 0.3. So it was busier than most.
+   WHY          It normally moves about $8.84 a day (2.3%).
+   WHY          +30% over the last 3 months.
+   WATCH        $379.45 is the level that matters. Above it, the idea is on
+   WRONG BELOW  $375.92, once it has gone through $379.45
+   ROOM TO      $386.52 (twice the risk)
+   NEWS         Dec 18 · Is Domino's Pizza Stock Underperforming the S&P 500? · https://www.barchart.com/story/news/9345547/is-domino-s-pizza-stock-underperforming-the-s-p-500
+   NEWS         Dec 16 · He Traded His Half of a Tiny Michigan Pizza Shop to His Brother Tom for a Used Volkswagen Beetle. 37 Years Later, Tom Monaghan Sold 93% Of The Company In a Deal Worth About $1 Billion. The Name Of The Pizza Company Is Domino’s · https://247wallst.com/investing/2026/12/16/he-traded-his-half-of-a-tiny-michigan-pizza-shop-to-his-brother-tom-for-a-used-volkswagen-beetle-37-years-later-tom-monaghan-sold-93-of-the-company-in-a-deal-worth-about-1-billion-the-name-of-the/
+   NEWS         Dec 15 · DPC Dash - Domino's Pizza China Wins Employees' Choice Distinction at Marsh's 2026 Star Employers Awards for Fifth Consecutive Year · https://finance.yahoo.com/small-business/articles/dpc-dash-dominos-pizza-china-100000497.html
+   TEST IT      trader.py simulate DPZ --entry 379.45 --stop 375.92 --target 386.52 --hold day --out .
+
+3. ANET · Arista Networks · Breaking out · score 80/100
+   LAST         $234.54 (+1.2%) · since the close: $235.16 (+0.3%)
+   WHY          It closed above its highest price of the last month ($232.39).
+   WHY          Volume was 0.5 times normal, on a quiet day when the rest of the market did 0.3. So it was busier than most.
+   WHY          It normally moves about $10.77 a day (4.6%).
+   WHY          +14% over the last 3 months.
+   WATCH        $236.23 is the level that matters. Above it, the idea is on
+   WRONG BELOW  $231.92, once it has gone through $236.23
+   ROOM TO      $244.85 (twice the risk)
+   NEWS         Dec 25 · Arista Networks (ANET) Just Gave Investors Something To Think About · https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html
+   NEWS         Dec 25 · If You Invested $1000 in Arista Networks a Decade Ago, This is How Much It'd Be Worth Now · https://finance.yahoo.com/markets/stocks/articles/invested-1000-arista-networks-decade-123002043.html
+   NEWS         Dec 24 · Brokers Suggest Investing in Arista Networks (ANET): Read This Before Placing a Bet · https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-arista-networks-133003975.html
+   TEST IT      trader.py simulate ANET --entry 236.23 --stop 231.92 --target 244.85 --hold day --out .
+
+ALSO CLOSE      CCI (breaking out, 80), TRGP (breaking out, 79), TKO (breaking out, 78), NUE (breaking out, 78), PANW (breaking out, 77), CSCO (breaking out, 77), P (breaking out, 76), GEN (breaking out, 76), FOXA (breaking out, 76), FTNT (breaking out, 76), RTX (breaking out, 75), MA (breaking out, 75)
+TOOK            18 seconds
+NOTE            Research and practice only. Not financial advice. It never places a trade.

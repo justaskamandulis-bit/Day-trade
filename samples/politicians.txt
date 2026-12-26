@@ -1,0 +1,156 @@
+You: Show me every stock politicians just reported buying
+
+REPORTED        House, last 30 days (Fri Nov 27 to Sun Dec 27) · newest filing Wed Dec 23
+FOUND           49 filings · 209 reported buys of 134 stocks · by 16 politicians
+
+1. MSFT · Microsoft Corporation · 4 politicians · $904,008 to $1,910,000 in all · -12.3% since the first one
+   BOUGHT       John J McGuire (VA05) · spouse · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-08 (18 days later)
+   BOUGHT       Josh Gottheimer (NJ05) · joint · $50,001 - $100,000 · traded 2026-11-11, reported 2026-12-15 (34 days later)
+   BOUGHT       Josh Gottheimer (NJ05) · joint · options · $250,001 - $500,000 · traded 2026-11-11, reported 2026-12-15 (34 days later) · Call options; Strike price $340; Expires 12/18/2026
+   BOUGHT       Josh Gottheimer (NJ05) · joint · options · $100,001 - $250,000 · traded 2026-11-11, reported 2026-12-15 (34 days later) · Call options; Strike price $335; Expires 12/18/2026
+   BOUGHT       Josh Gottheimer (NJ05) · joint · options · $500,001 - $1,000,000 · traded 2026-11-11, reported 2026-12-15 (34 days later) · Call options; Strike price $335; Expires 12/18/2026
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+   AND          2 more by Maria Elvira Salazar
+   ALSO SOLD    Josh Gottheimer sold MSFT in the same days: $880,005 to $1,850,000 (mostly options)
+
+2. PANW · Palo Alto Networks, Inc. · 3 politicians · $68,005 to $195,000 in all · +27.4% since the first one
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-27, reported 2026-12-21 (24 days later)
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-27, reported 2026-12-21 (24 days later)
+   BOUGHT       Jonathan Jackson (IL01) · joint · $50,001 - $100,000 · traded 2026-11-17, reported 2026-12-14 (27 days later)
+   BOUGHT       Jonathan Jackson (IL01) · spouse · $15,001 - $50,000 · traded 2026-11-19, reported 2026-12-14 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+
+3. NVDA · NVIDIA Corporation · 3 politicians · $7,007 to $105,000 in all · -34.5% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · self · $1,001 - $15,000 · traded 2026-11-09, reported 2026-12-22 (43 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-12, reported 2026-12-22 (40 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-10, reported 2026-12-08 (28 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-10, reported 2026-12-08 (28 days later)
+   AND          1 more by the same people
+
+4. AMD · Advanced Micro Devices, Inc. · 3 politicians · $5,005 to $75,000 in all · -10.0% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-12, reported 2026-12-22 (40 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-22 (27 days later)
+
+5. ANT · Anthropic, PBC · 3 politicians · $5,005 to $75,000 in all · +61.6% since the first one
+   BOUGHT       Jared Moskowitz (FL23) · self · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-21 (26 days later)
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-27, reported 2026-12-21 (24 days later)
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-27, reported 2026-12-21 (24 days later)
+   BOUGHT       John James (MI10) · spouse · $1,001 - $15,000 · traded 2026-11-19, reported 2026-12-18 (29 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · self · $1,001 - $15,000 · traded 2026-11-30, reported 2026-12-22 (22 days later)
+
+6. META · Meta Platforms, Inc. · 2 politicians · $6,006 to $90,000 in all · -1.0% since the first one
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-05, reported 2026-12-22 (78 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · self · $1,001 - $15,000 · traded 2026-11-09, reported 2026-12-22 (43 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-12, reported 2026-12-22 (40 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-05, reported 2026-12-08 (33 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-30, reported 2026-12-08 (8 days later)
+
+7. SPCX · Space Exploration Technologies Corp. · 2 politicians · $6,006 to $90,000 in all · +5.0% since the first one
+   BOUGHT       Jared Moskowitz (FL23) · self · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-21 (26 days later)
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-21 (26 days later)
+   BOUGHT       Jared Moskowitz (FL23) · child · $1,001 - $15,000 · traded 2026-11-27, reported 2026-12-21 (24 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-26, reported 2026-12-22 (57 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-30, reported 2026-12-22 (53 days later, late)
+
+8. WDC · Western Digital Corporation · 2 politicians · $4,004 to $60,000 in all · -24.0% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-05, reported 2026-12-22 (78 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-31, reported 2026-12-22 (52 days later, late)
+
+9. JPM · JP Morgan Chase & Co. · 2 politicians · $4,004 to $60,000 in all · -5.8% since the first one
+   BOUGHT       David J. Taylor (OH02) · self · $1,001 - $15,000 · traded 2026-12-09, reported 2026-12-10 (1 days later)
+   BOUGHT       David J. Taylor (OH02) · self · $1,001 - $15,000 · traded 2026-12-09, reported 2026-12-10 (1 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · self · $1,001 - $15,000 · traded 2026-09-30, reported 2026-12-22 (83 days later, late)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-05, reported 2026-12-22 (78 days later, late)
+
+10. MMM · 3M Company · 2 politicians · $3,003 to $45,000 in all · +9.1% since the first one
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-05, reported 2026-12-08 (33 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-05, reported 2026-12-08 (33 days later)
+
+11. AMZN · Amazon.com, Inc. · 2 politicians · $3,003 to $45,000 in all · +5.4% since the first one
+   BOUGHT       John J McGuire (VA05) · spouse · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-08 (18 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-05, reported 2026-12-08 (33 days later)
+   BOUGHT       Maria Elvira Salazar (FL27) · self · $1,001 - $15,000 · traded 2026-11-05, reported 2026-12-08 (33 days later)
+
+12. ACN · Accenture plc · 2 politicians · $2,002 to $30,000 in all · +2.1% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-22 (27 days later)
+
+13. APP · Applovin Corporation · 2 politicians · $2,002 to $30,000 in all · +28.4% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-12, reported 2026-12-22 (40 days later)
+
+14. COMP · Compass, Inc. · 2 politicians · $2,002 to $30,000 in all · +14.4% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-12-01, reported 2026-12-15 (14 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+
+15. DELL · Dell Technologies Inc. · 2 politicians · $2,002 to $30,000 in all · +33.0% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+
+16. TSLA · Tesla, Inc. · 2 politicians · $2,002 to $30,000 in all · +5.3% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $1,001 - $15,000 · traded 2026-11-20, reported 2026-12-15 (25 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-10-20, reported 2026-12-22 (63 days later, late)
+
+17. PG · Procter & Gamble Company · 2 politicians · $2,002 to $30,000 in all · +2.0% since the first one
+   BOUGHT       Lloyd Doggett (TX37) · self · $1,001 - $15,000 · traded 2026-11-16, reported 2026-12-04 (18 days later) · Automatic reinvestment of dividends earned.
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-22 (27 days later)
+
+18. LLY · Eli Lilly and Company · 2 politicians · $2,002 to $30,000 in all · +17.3% since the first one
+   BOUGHT       Harriet Hageman (WY00) · spouse · $1,001 - $15,000 · traded 2026-11-17, reported 2026-12-03 (16 days later) · Independent professionally managed account.
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+
+19. BKR · Baker Hughes Company · 2 politicians · $2,002 to $30,000 in all · -15.9% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-09-23, reported 2026-12-22 (90 days later, late)
+
+20. CEG · Constellation Energy Corporation · 2 politicians · $2,002 to $30,000 in all · +19.3% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Lucia Kay McBath (GA07) · spouse · $1,001 - $15,000 · traded 2026-11-25, reported 2026-12-22 (27 days later)
+
+21. AVGO · Broadcom Inc. · 2 politicians · $2,002 to $30,000 in all · +9.3% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       John J McGuire (VA05) · spouse · $1,001 - $15,000 · traded 2026-11-12, reported 2026-12-08 (26 days later)
+
+22. AXP · American Express Company · 2 politicians · $2,002 to $30,000 in all · -4.5% since the first one
+   BOUGHT       Dan Newhouse (WA04) · spouse · $1,001 - $15,000 · traded 2026-12-11, reported 2026-12-18 (7 days later)
+   BOUGHT       Jared Moskowitz (FL23) · self · $1,001 - $15,000 · traded 2026-11-06, reported 2026-12-21 (45 days later)
+
+23. PEP · Pepsico, Inc. · 1 politician · $16,002 to $65,000 in all · +0.0% since the first one
+   BOUGHT       Harriet Hageman (WY00) · spouse · $15,001 - $50,000 · traded 2026-11-09, reported 2026-12-03 (24 days later) · Independent professionally managed account.
+   BOUGHT       Harriet Hageman (WY00) · spouse · $1,001 - $15,000 · traded 2026-11-09, reported 2026-12-03 (24 days later) · Independent professionally managed account.
+
+24. COO · The Cooper Companies, Inc. · 1 politician · $15,001 to $50,000 in all · -2.7% since the first one
+   BOUGHT       Gilbert Cisneros (CA31) · self · $15,001 - $50,000 · traded 2026-11-17, reported 2026-12-15 (28 days later)
+
+25. SPGI · S&P Global Inc. · 1 politician · $15,001 to $50,000 in all · -1.1% since the first one
+   BOUGHT       Carol Devine Miller (WV01) · spouse · $15,001 - $50,000 · traded 2026-11-02, reported 2026-12-07 (35 days later)
+
+THE REST        109 more stocks, all on the page: TRV, CASY, SEIC, DSGX, DXCM, BMY, PH, STX, XEL, GOOGL, KO, AAPL, GEHC, PFE, AZTA, BNS, BE, BOOT, KMX, CHGCF, COHR, COIN, CMCSA, COST, CRWD, CYTK, DB, EIX, FDS, GIS, IP, KLAC, MOS, NHI, NEO, NVS, OKTA, PBT, SHAK, SKYD, TTWO, UFPI, WUXIF, YETI, ELF, AKAM, MTZ, TLN, ABNB, ALNY, AEP, AMT, BAC, XYZ, BA, BTI, CAH, CAVA, SCHW, CIEN, CMS, DAL, EMR, ESLOY, F, FPS, FCX, FSNUY, GVA, ICE, KEY, LAMR, LOW, MRNA, NTRA, OKE, PLTR, PGR, RVMD, ROIV, SANM, SSNC, SNPS, TWLO, VRSN, WBD, WELL, MU, GOOG, BRK-B, CTAS, HCA, MNST, AEIS, ALB, AEE, AMAT, ADSK, BKNG, CAT, DECK, ETN, GEV, QCOM, VRT, BEP, MRVL, GWW, LRCX
+OLD NEWS        William R. Keating also reported 2 older buys, traded 2025-04-04 to 2025-11-14. Left out, because it isn't recent (add --late to see them): https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf
+OLD NEWS        Lucia Kay McBath also reported 1677 older buys, traded 2019-08-23 to 2026-09-21. Left out, because it isn't recent (add --late to see them): https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+NOT STOCKS      21 buys of bonds, funds and private companies, left out of the ranking
+ON PAPER        11 filings are scans of paper forms, which the tool can't read. Open them to read them:
+                Diana Harshbarger, 2026-12-14: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf
+                Diana Harshbarger, 2026-12-14: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf
+                Diana Harshbarger, 2026-12-14: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf
+                Rohit Khanna, 2026-12-10: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf
+                David Kustoff, 2026-12-16: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf
+                Sam T. Liccardo, 2026-11-30: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf
+                Nicole Malliotakis, 2026-12-14: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf
+                Harold Dallas Rogers, 2026-12-03: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf
+                Harold Dallas Rogers, 2026-12-03: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf
+                Harold Dallas Rogers, 2026-12-03: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf
+                Tony Wied, 2026-12-04: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf
+SENATE          Not in this list. The Senate's site doesn't let tools in: see the skill for the 2-minute way to add it.
+REMEMBER        They have up to 45 days to report, and they report a range, not the exact amount. Prices may have moved a lot since.
+NOTE            Research and practice only. Not financial advice. It never places a trade.

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "day-trader-skill",
+  "description": "The Day Trader skill: eleven free Claude skills that scan the market every morning, show what politicians reported buying, and run any trade idea 10,000 times. Research only.",
+  "owner": {
+    "name": "Maverick Maltin",
+    "url": "https://mavgpt.ai"
+  },
+  "plugins": [
+    {
+      "name": "day-trader",
+      "description": "Eleven Claude skills for researching and practicing trades: a morning scan of 500+ charts, politicians' reported trades, a 10,000-run simulator, backtests, paper trading and a journal. Never places a trade. Not financial advice.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/day-trader-skill"
+    }
+  ]
+}

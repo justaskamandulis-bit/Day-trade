@@ -1,0 +1,21 @@
+You: Run this trade 10,000 times
+
+TRADE           Buy UHS · get in $201.30 · stop $199.07 · target $205.76 · out by the end of the day
+SIZE            4.9677 shares, $1,000.00 in the trade, $11.08 at risk if the stop works
+RUNS            10,000, each on shuffled pieces of 47 real trading days of 5-minute prices
+
+WON             3,942 of 10,000 times (39.4%)
+LOST            6,058 of 10,000 times (60.6%)
+WHEN IT WON     $16.52 on average
+WHEN IT LOST    -$10.82 on average
+WORST 1 IN 100  -$12.16 or worse. The single worst was -$14.18
+PER TRADE       -$0.04 on average, wins and losses together
+BREAK EVEN      it has to win 39.6% of the time to break even with these exits. It won 39.4%
+HOW IT ENDED    hit the target 2,393 times, hit the stop 5,362 times, ran out of time 2,245 times
+STOP SKIPPED    195 times the price jumped straight past the stop, and it lost more than planned
+100 IN A ROW    the middle result is -$10. 9 times in 10 it lands between -$247 and $242. Expect a losing streak of about 8
+IF THE TREND    of the last 60 days keeps going exactly the same, it wins 45.3% instead. Don't count on that
+SO              It comes out about even after costs. This says how the exits behave, not whether you're right about the stock.
+SEED            7 (add --seed 7 to get exactly this again) · slippage 0.03% · 2.1 seconds
+PAGE            simulate-UHS.html
+NOTE            Research and practice only. Not financial advice. It never places a trade.
