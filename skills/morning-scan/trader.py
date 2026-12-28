@@ -787,7 +787,7 @@ OWNER = {"SP": "spouse", "JT": "joint", "DC": "child", "": "self"}
 
 
 def parse_filing(raw):
-    """Every transaction in one filing. An empty list means it's a scan of a paper form."""
+    """Every transaction in one filing. An empty list means it's a scan of a paper form, or locked."""
     out, cur, tail = [], None, None
     for line in pdf_lines(raw):
         cell = {}
@@ -859,28 +859,68 @@ def plain_name(x):
 
 
 def read_filing(f):
-    """Filings never change, so each one is read once and remembered."""
+    """Filings never change, so each one is read once and remembered. No rows means a paper form, and "locked" means that
+    the House saved it so its text can't be copied. Anyone can still open that one and read it, so that's what the skill does."""
     d = os.path.join(HOME, "filings")
     os.makedirs(d, exist_ok=True)
     path = os.path.join(d, f["id"] + ".json")
     try:
         with open(path, encoding="utf-8") as h:
-            return json.load(h)
+            rows = json.load(h)
+        if rows or not f["id"].startswith("20"):  # 20... was filed online, so no rows is an old save from before "locked"
+            return rows
     except (OSError, ValueError):  # not read yet, or a save that got cut off
         pass
     raw = fetch(f["url"], 86400)
     if raw is None:
         return None
-    rows = parse_filing(raw)
-    tmp = "%s.%d.%d" % (path, os.getpid(), threading.get_ident())
-    with open(tmp, "w", encoding="utf-8") as h:
-        json.dump(rows, h)
-    os.replace(tmp, path)
+    rows = parse_filing(raw) or ("locked" if b"/Encrypt" in raw else [])
+    remember(path, json.dumps(rows).encode())
     return rows
 
 
+def remember(path, data):
+    tmp = "%s.%d.%d" % (path, os.getpid(), threading.get_ident())
+    with open(tmp, "wb") as h:
+        h.write(data)
+    os.replace(tmp, path)
+
+
+def save_report(f):
+    """A locked report, just as the House posted it, for Claude to open and read."""
+    path = os.path.join(HOME, "filings", f["id"] + ".pdf")
+    if not os.path.exists(path):
+        raw = fetch(f["url"], 86400)
+        if raw is None:
+            return "didn't download"
+        remember(path, raw)
+    return path
+
+
+def typed_rows(path):
+    """Trades someone read off a report themselves. A House report's are remembered as that report, so it only takes once.
+    The Senate's come back, to go in this list."""
+    house, senate = {}, []
+    for r in senate_rows(path):
+        m = re.search(r"/ptr-pdfs/(\d{4})/(\d+)\.pdf", r["url"])
+        if not m and r["who"] == "Sen. ":
+            die("Each House row needs the report's link in 'url', and each Senate row needs a name in 'senator'. This one has neither: %s" % r)
+        if m:
+            house.setdefault(m.groups(), []).append({k: v for k, v in r.items() if k not in ("who", "seat", "filed", "url")})
+        else:
+            senate.append(r)
+    os.makedirs(os.path.join(HOME, "filings"), exist_ok=True)
+    for (year, i), rows in house.items():
+        f = next((x for x in house_index(int(year)) if x["id"] == i), None)
+        if not f:
+            die("Report %s isn't in the House's list for %s. Copy the link from the LOCKED line exactly." % (i, year))
+        remember(os.path.join(HOME, "filings", i + ".json"), json.dumps(rows).encode())
+        row("ADDED", "%d trade%s from %s's report of %s, and remembered for next time" % (len(rows), "" if len(rows) == 1 else "s", f["who"], day(f["filed"])))
+    return senate
+
+
 def senate_rows(path):
-    """Rows someone copied from the Senate's own site: filed, senator, date, ticker, name, type, amount."""
+    """Rows someone read off reports themselves: filed, senator, date, ticker, name, type, amount, and the rest."""
     out = []
     with open(path, encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -889,11 +929,11 @@ def senate_rows(path):
             try:
                 filed, when = (dt.date.fromisoformat(r[k]) for k in ("filed", "date"))
             except (KeyError, ValueError):
-                die("Each Senate row needs 'filed' and 'date' as YYYY-MM-DD. This one doesn't: %s" % r)
+                die("Each row needs 'filed' and 'date' as YYYY-MM-DD. This one doesn't: %s" % r)
             out.append({"who": "Sen. " + re.sub(r"^sen\w*\.?\s+", "", r.get("senator", ""), flags=re.I), "seat": "Senate", "filed": filed, "url": r.get("url", ""),
                         "owner": r.get("owner", "").lower() or "self", "date": when.isoformat(), "ticker": r.get("ticker", "").upper(),
-                        "name": r.get("name", ""), "type": "P" if r.get("type", "").lower().startswith("p") else "S", "kind": r.get("kind", "ST") or "ST",
-                        "amount": r.get("amount", ""), "low": (nums or [0])[0], "high": (nums or [0])[-1], "about": ""})
+                        "name": r.get("name", ""), "type": {"p": "P", "e": "E"}.get(r.get("type", "")[:1].lower(), "S"), "kind": r.get("kind", "ST") or "ST",
+                        "amount": r.get("amount", ""), "low": (nums or [0])[0], "high": (nums or [0])[-1], "about": r.get("about", "")})
     return out
 
 
@@ -903,6 +943,7 @@ KINDS = {"ST": "stock", "OP": "options", "EF": "ETF", "ET": "ETF", "PS": "privat
 def cmd_politicians(a):
     today = dt.date.today()
     since = today - dt.timedelta(days=a.days)
+    typed = typed_rows(a.add) if a.add else []
     idx = []
     for y in range(since.year, today.year + 1):
         idx += house_index(y)
@@ -914,16 +955,18 @@ def cmd_politicians(a):
     print("Reading %d filing%s..." % (len(idx), "" if len(idx) == 1 else "s"), file=sys.stderr)
     with futures.ThreadPoolExecutor(8) as ex:
         read = list(ex.map(read_filing, idx))
-    rows, paper, failed = [], [], []
+    rows, shut, paper, failed = [], [], [], []
     for f, r in zip(idx, read):
         if r is None:
             failed.append(f)
+        elif r == "locked":
+            shut.append(f)
         elif not r:
             paper.append(f)
-        for x in r or []:
+        for x in r if isinstance(r, list) else ():
             rows.append(dict(x, who=f["who"], seat=f["seat"], filed=f["filed"], url=f["url"]))
-    if a.senate:
-        rows += [r for r in senate_rows(a.senate) if since <= r["filed"] <= today and (not a.member or a.member.lower() in r["who"].lower())]
+    if typed:
+        rows += [r for r in typed if since <= r["filed"] <= today and (not a.member or a.member.lower() in r["who"].lower())]
     for r in rows:  # filings sometimes use a company's old ticker
         r["ticker"] = {"BHGE": "BKR", "FB": "META", "SQ": "XYZ"}.get(r["ticker"], r["ticker"])
     if a.ticker:
@@ -1010,6 +1053,15 @@ def cmd_politicians(a):
             w, len(rs), verb, "" if len(rs) == 1 else "s", ds[0], ds[-1], u))
     if other:
         row("NOT STOCKS", "%d %ss of bonds, funds and private companies, left out of the ranking" % (len(other), verb))
+    if shut:
+        shut.sort(key=lambda f: f["filed"], reverse=True)
+        some = shut if a.member else shut[:10]
+        row("LOCKED", "%s that the House saved so tools can't copy from %s, so %s trades aren't in this list yet. Anyone can open and read %s, so do that, then add the trades with --add (the skill says how):" % (
+            many(len(shut), "report"), *(("it", "its", "it") if len(shut) == 1 else ("them", "their", "them"))))
+        for f in some:
+            row("", "%s (%s), %s: %s · %s" % (f["who"], f["seat"], f["filed"], save_report(f), f["url"]))
+        if len(shut) > len(some):
+            row("", "and %d older ones. Add --member and a name to get that person's." % (len(shut) - len(some)))
     if paper:
         row("ON PAPER", "%d filings are scans of paper forms, which the tool can't read. Open them to read them:" % len(paper))
         for f in paper:
@@ -1024,8 +1076,8 @@ def cmd_politicians(a):
                                                     tile(len(who), "politicians"), tile("%d days" % a.days, "of filings, through %s" % day(today)))
         more = "<h2>Old trades, only reported now</h2><div class=card>%s<p class=small>Left out of the ranking, because these aren't recent.</p></div>" % "".join(
             "<p><a href='%s'>%s</a>: %d older %ss</p>" % (E_(u), E_(w), len(rs), verb) for (w, u), rs in late.items()) if late else ""
-        scans = "<h2>Filed on paper</h2><div class=card>%s</div>" % "".join("<p><a href='%s'>%s, %s</a></p>" % (
-            E_(f["url"]), E_(f["who"]), f["filed"]) for f in paper) if paper else ""
+        scans = "".join("<h2>%s</h2><div class=card>%s</div>" % (title, "".join("<p><a href='%s'>%s, %s</a></p>" % (
+            E_(f["url"]), E_(f["who"]), f["filed"]) for f in fs)) for title, fs in (("Locked, so not in this list yet", shut), ("Filed on paper", paper)) if fs)
         write_page(a.out, "politicians-%s.html" % today.isoformat(), "What politicians just reported %sing" % verb,
                    "%s filings from %s to %s. The most-bought stocks first. Every name links to the real filing." % (where, day(since), day(today))
                    if not a.sells else "%s filings from %s to %s." % (where, day(since), day(today)),
@@ -1846,7 +1898,7 @@ def main():
     x.add_argument("--ticker", help="only this stock")
     x.add_argument("--sells", action="store_true", help="what they sold instead")
     x.add_argument("--late", action="store_true", help="include trades more than 90 days old when they were reported")
-    x.add_argument("--senate", help="a CSV of Senate reports to add")
+    x.add_argument("--add", "--senate", dest="add", help="a CSV of trades you read off a report yourself, House or Senate")
     x.add_argument("--top", type=int, default=25)
     x.add_argument("--each", type=int, default=6, help="trades listed per stock")
     x.add_argument("--out", help="folder for the page")

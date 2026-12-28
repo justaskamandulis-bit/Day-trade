@@ -105,6 +105,10 @@ no account. They can be delayed, and once in a while they're wrong, so check the
 before you do anything. Politicians' trades come from the
 [Clerk of the U.S. House](https://disclosures-clerk.house.gov/FinancialDisclosure).
 
+**Older House reports take one extra step.** The House saved every report filed online up to September 22, 2026
+so tools can't copy from it. You can still open and read them, so Claude does that and adds the trades to your list. It
+happens when you ask about a person or go back a few months, and each report only takes once.
+
 **The Senate takes one extra step.** The Senate's site doesn't let tools in. If Claude is connected to
 your Chrome, you accept the site's agreement yourself, and Claude reads the reports from there. The House
 comes in by itself.
